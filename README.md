@@ -308,3 +308,30 @@ No database or external storage is used.
 All data is lost when the application terminates.
 
 ---
+
+## Testing
+
+The application was tested using a clean compilation from the terminal to verify that it can be built independently of the IDE.
+
+The following workflows were tested:
+
+- Adding and viewing students
+- Searching students by ID
+- Updating student details
+- Activating and deactivating students
+- Adding and viewing courses
+- Searching courses by ID
+- Updating course details
+- Activating and deactivating courses
+- Enrolling students in courses
+- Viewing student enrollments
+- Completing enrollments
+- Cancelling enrollments
+- Preventing enrollment of inactive students
+- Preventing enrollment in inactive courses
+- Preventing duplicate active enrollments
+- Handling non-existent student and course IDs
+- Handling invalid numeric input
+- Gracefully handling application-specific exceptions
+
+The project was successfully compiled and executed from the terminal using JDK 17.
